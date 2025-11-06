@@ -1,0 +1,25 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Base de datos local
+db.sqlite3
+
+# Variables de entorno / secretos
+.env
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+
+# Configs de editores
+.vscode/
+.idea/
+
+# Archivos de Django collectstatic (si los usás)
+staticfiles/
+media/
+
+# Archivos del sistema
+Thumbs.db
+.DS_Store
